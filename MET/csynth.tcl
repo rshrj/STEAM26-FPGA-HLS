@@ -1,7 +1,6 @@
 # Project
-open_project -reset "METProjFloat"
-# TODO replace with your implementation
-add_files dummy_met.cpp
+open_project -reset "METProj"
+add_files met.cpp
 set_top compute_met
 
 # Solution
