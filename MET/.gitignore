@@ -1,0 +1,47 @@
+# Vitis build outputs
+**/build/
+**/export/
+**/hw/sdt/
+**/compile_commands.json
+
+# Vitis IDE-generated metadata
+**/_ide/*
+!**/_ide/version.ini
+
+# Vitis / v++ temporary outputs
+**/_x/
+**/.Xil/
+**/logs/
+**/reports/
+**/package/
+**/link/
+**/sw_emu/
+**/hw_emu/
+
+# Compiler artifacts
+*.o
+*.obj
+*.d
+*.a
+*.so
+*.elf
+*.map
+
+# Generated FPGA accelerator artifacts
+*.xo
+*.xclbin
+*.xclbin.info
+*.ltx
+*.wdb
+*.wcfg
+*.jou
+*.log
+*.str
+
+# Lock and temporary files
+*.lock
+*.lck
+*.tmp
+*~
+.DS_Store
+Thumbs.db
